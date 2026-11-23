@@ -1,6 +1,9 @@
 # pull the base image
 FROM python:3.11-slim
 
+# print output straight away, so `docker logs` shows it
+ENV PYTHONUNBUFFERED=1
+
 # create working directory
 WORKDIR /app
 

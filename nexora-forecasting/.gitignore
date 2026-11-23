@@ -2,3 +2,11 @@ aws-step-by-step-guide.md
 deploy-to-server.md
 launch-instance.md
 setting-up-nginx.md
+mlflow.db
+mlruns/
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
